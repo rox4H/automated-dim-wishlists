@@ -1,0 +1,24 @@
+{
+  "weapon_id": "defiance-of-yasmin-harrowed_s18",
+  "weapon_perk_pool_id": "defiance-of-yasmin-harrowed_s18",
+  "publication_status": "mechanically_validated",
+  "validation_scope": "canonical-dependencies-and-perk-slots",
+  "recommendations": [
+    {
+      "mode": "pve",
+      "name": "DEFIANCE OF YASMIN (HARROWED)",
+      "barrel": "arrowhead-brake",
+      "magazine": "accurized-rounds",
+      "perk_3": "firefly",
+      "perk_4": "demolitionist",
+      "description": "```text\nDEFIANCE OF YASMIN (HARROWED)\n```",
+      "github_username": "rox4H",
+      "issue_number": 33,
+      "submitted_at": "2026-12-30T00:04:24Z",
+      "publication_status": "mechanically_validated",
+      "validation_scope": "canonical-dependencies-and-perk-slots",
+      "published_by": "github-actions[bot]"
+    }
+  ],
+  "published_by": "github-actions[bot]"
+}
